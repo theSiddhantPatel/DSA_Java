@@ -2,6 +2,7 @@ package striverDsaNotion.array;
 
 //https://leetcode.com/problems/set-matrix-zeroes/
 public class setMatrixZeroes73 {
+
     // better approach
     public static void setZeroes(int[][] matrix) {
         int m = matrix.length;
@@ -99,7 +100,7 @@ public class setMatrixZeroes73 {
     }
 
     public static void main(String[] args) {
-        int[][] matrix = { { 1, 1, 1 }, { 1, 0, 1 }, { 1, 1, 1 } };
+        int[][] matrix = {{1, 1, 1}, {1, 0, 1}, {1, 1, 1}};
         // setZeroes(matrix);
         setZeroes2(matrix);
         for (int i = 0; i < 3; i++) {

@@ -13,10 +13,13 @@ public class multiplyMatrices {
     }
 
     public static void multiply(int c1, int c2, int r1, int[][] arr1, int[][] arr2) {
+        // r2=c1;
         int[][] mul = new int[r1][c2];
         for (int i = 0; i < r1; i++) {
             for (int j = 0; j < c2; j++) {
-                mul[i][j] += arr1[i][j] * arr2[j][j];
+                for (int k = 0; k < c1; k++) {
+                    mul[i][j] += arr1[i][k] * arr2[k][j];
+                }
 
             }
         }

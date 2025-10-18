@@ -24,9 +24,9 @@ public class spiralMatrix {
     }
 
     static void printMatrix(int[][] matrix) {
-        for (int i = 0; i < matrix.length; i++) {
-            for (int j = 0; j < matrix[i].length; j++) {
-                System.out.print(matrix[i][j] + " ");
+        for (int[] matrix1 : matrix) {
+            for (int j = 0; j < matrix1.length; j++) {
+                System.out.print(matrix1[j] + " ");
             }
             System.out.println();
         }
@@ -39,24 +39,28 @@ public class spiralMatrix {
             // topRow -> leftCol to rightCol
             for (int j = leftColumn; j <= rightColumn && totalElements < r * c; j++) {
                 System.out.print(matrix[topRow][j] + " ");
+                  totalElements ++;
             }
             topRow++;
             // rightCol -> topRow to bottomRow
             for (int i = topRow; i <= bottomRow && totalElements < r * c; i++) {
                 System.out.print(matrix[i][rightColumn] + " ");
+                  totalElements ++;
             }
             rightColumn--;
             // bottomRow-> rightCol to leftCol
             for (int j = rightColumn; j >= leftColumn && totalElements < r * c; j--) {
                 System.out.print(matrix[bottomRow][j] + " ");
+                  totalElements ++;
             }
             bottomRow--;
             // leftCol-> bottomRow to topRow
             for (int i = bottomRow; i >= topRow && totalElements < r * c; i--) {
                 System.out.print(matrix[i][leftColumn] + " ");
+                  totalElements ++;
             }
             leftColumn++;
-            totalElements += 4;
+          
         }
     }
 

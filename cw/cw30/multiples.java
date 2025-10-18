@@ -3,6 +3,7 @@ package cw30;
 import java.util.Scanner;
 
 public class multiples {
+
     static void pm(int n, int k) {
         // base case
         if (k == 0) {

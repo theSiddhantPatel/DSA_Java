@@ -1,6 +1,7 @@
 package striverDsaNotion.bitManipulation;
 
 public class reverseBits190 {
+
     public int reverseBits(int n) {
         // logic problem
         int result = 0;
