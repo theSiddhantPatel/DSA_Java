@@ -3,6 +3,7 @@ package cw28;
 import java.util.Scanner;
 
 public class factorial {
+
     public static long printFactorial(int n) {
         // base case
         if (n == 1 /* || n == 1 */) {
@@ -16,7 +17,7 @@ public class factorial {
         return fact;
     }
 
-    @SuppressWarnings({ "resource" })
+    @SuppressWarnings({"resource"})
     public static void main(String[] args) {
         // printFactorial(10);
         // int n;

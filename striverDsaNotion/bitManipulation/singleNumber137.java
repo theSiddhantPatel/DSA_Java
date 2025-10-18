@@ -1,6 +1,7 @@
 package striverDsaNotion.bitManipulation;
 
 public class singleNumber137 {
+
     public int singleNumber(int[] nums) {
 
         /*
@@ -11,11 +12,13 @@ public class singleNumber137 {
         for (int k = 0; k < 32; k++) {
             int count1 = 0;
             for (int num : nums) {
-                if ((num & (1 << k)) != 0)
+                if ((num & (1 << k)) != 0) {
                     count1++;
+                }
             }
-            if (count1 % 3 == 1)
+            if (count1 % 3 == 1) {
                 result = result | 1 << k;
+            }
         }
         return result;
     }

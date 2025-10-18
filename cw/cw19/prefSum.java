@@ -17,6 +17,14 @@ public class prefSum {
             System.out.println(prefixSumArr[j - 1] - prefixSumArr[i - 2]);
     }
 
+    static int[] suffixSum(int[] arr) {
+        int n = arr.length;
+        for (int i = n - 2; i >= 0; i--) {
+            arr[i] += arr[i + 1];
+        }
+        return arr;
+    }
+
     public static void main(String[] args) {
         int arr[] = { 1, 3, 4, 6, 5 };
         makePrefixSum(arr);
@@ -25,5 +33,14 @@ public class prefSum {
         prefixSumQueries(arr, 1, 4);
         prefixSumQueries(arr, 2, 5);
 
+        for (int i : arr) {
+            System.out.print(i + " ");
+        }
+        System.out.println();
+
+        suffixSum(arr);
+        for (int i : arr) {
+            System.out.print(i + " ");
+        }
     }
 }

@@ -1,7 +1,9 @@
-package striverDsaNotion.linkedList;
+package striverDsaSheet.linkedList;
 
 public class intersectionOfTwoLL160 {
+
     public static class ListNode {
+
         int val;
         ListNode next;
 
@@ -38,8 +40,9 @@ public class intersectionOfTwoLL160 {
             while (tempA != null) {
                 tempA = tempA.next;
                 tempB = tempB.next;
-                if (tempA == tempB)
+                if (tempA == tempB) {
                     return tempA;
+                }
             }
         } else if (countA > countB) {
             while (countA > countB) {
@@ -50,8 +53,9 @@ public class intersectionOfTwoLL160 {
             while (tempA != null) {
                 tempA = tempA.next;
                 tempB = tempB.next;
-                if (tempA == tempB)
+                if (tempA == tempB) {
                     return tempA;
+                }
             }
         } else {
             while (countA < countB) {
@@ -62,8 +66,9 @@ public class intersectionOfTwoLL160 {
             while (tempA != null) {
                 tempA = tempA.next;
                 tempB = tempB.next;
-                if (tempA == tempB)
+                if (tempA == tempB) {
                     return tempA;
+                }
             }
         }
         return null;
@@ -89,7 +94,6 @@ public class intersectionOfTwoLL160 {
 
         intersectionOfTwoLL160 x = new intersectionOfTwoLL160();
         System.out.println(x.getIntersectionNode(a, g));
-        ;
 
     }
 }
