@@ -1,7 +1,11 @@
 package striverDsaNotion.linkedList;
 
+import java.util.HashSet;
+
 public class removeNthNodefromEnd19 {
+
     public static class ListNode {
+
         int val;
         ListNode next;
 
@@ -88,5 +92,31 @@ public class removeNthNodefromEnd19 {
         a = removeNthFromEnd(a, 5);
         display(a);
 
+    }
+
+    public ListNode modifiedList(int[] nums, ListNode head) {
+        HashSet<Integer> numsSet = new HashSet<>();
+        for (int i : nums) {
+            numsSet.add(i);
+        }
+
+        //special case : to remove the head node
+        while (head != null && numsSet.contains(head.val)) {
+            head = head.next;
+        }
+        if (head == null) {
+            return null;
+        }
+
+        ListNode current = head;
+
+        while (current.next != null) {
+            if (numsSet.contains(current.next.val)) {
+                current.next = current.next.next;
+            } else {
+                current = current.next;
+            }
+        }
+        return head;
     }
 }

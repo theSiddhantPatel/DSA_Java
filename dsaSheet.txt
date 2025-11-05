@@ -154,7 +154,7 @@ https://leetcode.com/problems/gas-station/
 https://leetcode.com/problems/minimum-deletion-cost-to-avoid-repeating-letters/
 https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/
 https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/
-https://leetcode.com/problems/remove-k-digits/
+✅https://leetcode.com/problems/remove-k-digits/  
 https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/
 https://leetcode.com/problems/non-overlapping-intervals/
 
