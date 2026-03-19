@@ -1,1 +1,0 @@
-        int t = s.nextInt();
